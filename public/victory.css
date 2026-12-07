@@ -1,0 +1,24 @@
+.victory-stage{--victory-color:#6dc1ff;position:relative;isolation:isolate;overflow:hidden;border:1px solid #ffffff38;border-radius:18px;background:radial-gradient(ellipse at 50% 25%,#1b5274,#0a1422 75%);text-align:center;padding:24px 16px 20px;margin-bottom:18px;box-shadow:inset 0 1px #ffffff40,0 16px 60px #0006}
+.victory-stage.red{--victory-color:#ff727c;background:radial-gradient(ellipse at 50% 25%,#722b3d,#180e1e 75%)}
+.victory-stage.tie{--victory-color:#e7d799;background:radial-gradient(ellipse at 50% 25%,#4e4931,#11191f 75%)}
+.victory-content{position:relative;z-index:1}.victory-kicker{font-size:10px;letter-spacing:.24em;color:var(--victory-color);font-weight:800}
+.victory-emblem{width:58px;height:58px;margin:14px auto 8px;display:grid;place-items:center;font-size:34px;color:#fff0c1;border:2px solid #ffe6a299;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:#ffffff15;animation:emblem-land .8s cubic-bezier(.16,1,.3,1) both}
+#lobby .victory-stage h2,.victory-stage h2{font-size:clamp(32px,5vw,56px);font-weight:900;letter-spacing:.04em;line-height:1.15;margin:5px 0;color:#fff;animation:title-land .8s cubic-bezier(.16,1,.3,1) both;text-shadow:0 3px 0 #0005,0 0 32px var(--victory-color)}
+.victory-word{font-size:12px;font-weight:800;letter-spacing:.65em;padding-left:.65em;color:var(--victory-color);animation:result-reveal .6s .25s both}
+.victory-roster{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:19px}
+.victory-player{display:flex;align-items:center;text-align:left;gap:10px;padding:10px 14px;border:1px solid #ffffff25;border-radius:10px;background:#080e19b3;animation:result-reveal .6s .4s both;min-width:150px}
+.victory-player small{display:block;color:var(--victory-color);font-size:10px;letter-spacing:.1em}.victory-player strong{display:block;color:#fff;font-size:14px;margin-top:4px}.victory-player .player-avatar{width:38px;height:38px}
+.victory-fx{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.victory-ring{position:absolute;left:50%;top:42%;width:180px;height:180px;border:2px solid var(--victory-color);border-radius:50%;animation:ring-burst 1.4s .15s both}
+.victory-ring.second{animation-delay:.35s;border-width:1px}
+.victory-rays{position:absolute;inset:-90%;background:repeating-conic-gradient(from 12deg,transparent 0deg 22deg,#ffffff14 23deg 24deg,transparent 25deg 45deg);animation:rays-reveal 1.8s ease-out both}
+.victory-fx i{position:absolute;left:50%;top:42%;width:5px;height:13px;background:var(--tone);border-radius:1px;opacity:0;animation:confetti-burst 1.9s var(--delay) cubic-bezier(.1,.45,.35,1) both}
+.victory-stage~.final-score{animation:result-reveal .6s .3s both}.victory-stage~.breakdown{animation:result-reveal .5s .5s both}
+@keyframes title-land{from{transform:translateY(-55px) scale(1.22);opacity:0}to{transform:none;opacity:1}}
+@keyframes emblem-land{from{transform:translateY(-70px) rotate(-24deg) scale(.5);opacity:0}to{transform:none;opacity:1}}
+@keyframes ring-burst{0%{transform:translate(-50%,-50%) scale(.15);opacity:0}18%{opacity:.6}100%{transform:translate(-50%,-50%) scale(3);opacity:0}}
+@keyframes confetti-burst{0%{transform:translate(0,0) rotate(0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(var(--dx),calc(var(--dy) + 100px)) rotate(var(--spin));opacity:0}}
+@keyframes rays-reveal{from{transform:rotate(-18deg) scale(.7);opacity:0}35%{opacity:.7}to{transform:rotate(8deg) scale(1);opacity:.18}}
+@keyframes result-reveal{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.victory-stage *,.victory-stage~.final-score,.victory-stage~.breakdown{animation:none!important}.victory-fx{display:none}}
+@media(prefers-contrast:more){.victory-stage,.victory-player{border:2px solid white;background:#101820}.victory-fx{display:none}}

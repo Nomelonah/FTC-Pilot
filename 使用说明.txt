@@ -1,0 +1,1 @@
+完整解压后，在安装 Node.js 20 或以上版本的 Windows 上双击 Start.cmd。浏览器打开 http://127.0.0.1:3002/ ，游戏期间保持窗口打开。Mac 或 Linux 在解压目录运行 node server.mjs。依赖已随包提供。独立联机账号首次运行时保存在 data 目录。局域网联机：在解压目录打开 PowerShell，执行 $env:FTC_HOST="0.0.0.0" ，再执行 node server.mjs，同一网络的玩家通过 http://主机局域网IP:3002/ 进入；需要允许防火墙专用网络访问。

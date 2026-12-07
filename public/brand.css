@@ -1,0 +1,10 @@
+.brand{display:flex;align-items:center;gap:10px;letter-spacing:-.5px}
+.brand-mark{width:29px;height:29px;display:block}
+.brand-word{font-weight:800}.brand-word span{color:#d8ed91}
+.header-actions{display:flex;align-items:center;gap:8px}
+.github-link{display:flex;align-items:center;gap:7px;color:#d5dfdb;text-decoration:none;font-size:11px;padding:8px 11px;border:1px solid #ffffff20;border-radius:8px;background:#111f24b8}
+.github-link{display:none}
+.github-link:hover{background:#26383a;color:white}.github-link svg{width:15px;height:15px;fill:currentColor}
+.project-note{color:#9daaa8;font-size:9px;letter-spacing:.7px}
+.language-toggle{white-space:nowrap;border-color:#ffffff20;padding:8px 11px}
+@media(max-width:650px){.project-note{display:none}.github-link span{display:none}.github-link{padding:8px}.brand-mark{width:25px;height:25px}}

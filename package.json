@@ -1,0 +1,17 @@
+{
+  "name": "biobuzz-web-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "three": "^0.180.0",
+    "ws": "^8.21.0"
+  }
+}
