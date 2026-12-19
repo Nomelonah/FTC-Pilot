@@ -7,7 +7,8 @@ FTC Pilot 是一款在浏览器里驾驶 FTC 机器人的 3D 模拟器。你可�
 安装 Node.js 20 或更高版本，下载或克隆整个仓库。运行依赖已随项目提供。
 
 - **Windows**：双击项目根目录里的 `Start.cmd`，等窗口显示启动地址后，在浏览器打开 [FTC Pilot](http://127.0.0.1:3002/)。
-- **macOS / Linux**：在项目根目录执行 `node server.mjs`，然后打开同一地址。
+- **macOS**：双击项目根目录里的 `Start.command`，会自动启动服务并打开 [FTC Pilot](http://127.0.0.1:3002/)。如果系统提示无法打开，右键该文件选择「打开」。
+- **Linux**：在项目根目录执行 `node server.mjs`，然后打开同一地址。
 
 游戏期间保持终端窗口开启。按 Ctrl+C 可以停止服务。浏览器应支持 WebGL。
 
